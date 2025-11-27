@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yahya — University Admission Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0d0d1a;
+      --accent:#ffffff;
+      --muted:#b8b8d1;
+      --brand:#8b3dff;
+      --brand2:#1a0d2e;
+      --brand3:#001f4d;
+      --card-bg:#1a1a33;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.5;margin:0;background:var(--bg);color:var(--accent);}
+    .container{max-width:1100px;margin:0 auto;padding:32px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{font-weight:700;font-size:20px;color:var(--brand)}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+    nav a{color:var(--muted);text-decoration:none}
+    nav a:hover{color:var(--brand)}
+    .cta{background:var(--brand);color:white;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* Hero Intro & Stats Styles */
+    .hero-intro{
+      text-align:center;
+      margin-bottom:30px;
+    }
+    .hero-intro h1{
+      font-size:36px;
+      margin-bottom:10px;
+      color:var(--brand);
+    }
+    .hero-intro p{
+      font-size:18px;
+      color:var(--muted);
+    }
+    .hero-stats{
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      margin-top:20px;
+      flex-wrap:wrap;
+    }
+    .hero-stats .stat{
+      display:flex;
+      align-items:center;
+      gap:15px;
+      background:var(--card-bg);
+      padding:15px 25px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.2);
+      transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .hero-stats .stat:hover{
+      transform:scale(1.05);
+      box-shadow:0 12px 25px rgba(0,0,0,0.3);
+    }
+    .hero-stats .circle{
+      width:100px;
+      height:100px;
+      line-height:100px;
+      border-radius:50%;
+      background:linear-gradient(135deg, #1e3c72, #2a5298);
+      color:#fff;
+      font-size:24px;
+      font-weight:bold;
+      text-align:center;
+      flex-shrink:0;
+      box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    }
+    .hero-stats .stat p{
+      font-size:18px;
+      font-weight:600;
+      color:var(--accent);
+      margin:0;
+    }
+
+    /* Existing template styles */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:center;padding:40px 0;background:var(--card-bg);border-radius:10px}
+    .btn-row{display:flex;gap:12px}
+    .button{padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:700;cursor:pointer}
+    .primary{background:var(--brand);color:#fff;border:none}
+    .ghost{background:transparent;border:1px solid var(--brand);color:var(--brand)}
+
+    .stats{display:flex;gap:14px;margin-top:22px}
+    .stat h3{margin:0;font-size:20px;color:var(--brand)}
+    .stat p{margin:6px 0 0;color:var(--muted);font-weight:600}
+
+    section{padding:28px 0;border-top:1px solid var(--brand3)}
+    section h2{color:var(--brand);font-size:28px;margin-bottom:16px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card-bg);padding:18px;border-radius:10px;border:1px solid var(--brand3)}
+    .lead{font-size:18px;font-weight:600;color:var(--brand);margin-bottom:8px}
+
+    .process{display:flex;gap:12px;flex-direction:column}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .step .num{width:44px;height:44px;border-radius:10px;background:var(--brand);display:grid;place-items:center;font-weight:800;color:#fff}
+
+    .testimonial{background:var(--card-bg);padding:18px;border-radius:10px;border:1px solid var(--brand3)}
+
+    footer{padding:28px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--brand3)}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid var(--brand3);font-size:14px;background:var(--card-bg);color:var(--accent)}
+    textarea{min-height:100px;resize:vertical}
+
+    @media(max-width:880px){.hero{grid-template-columns:1fr;}.grid-3{grid-template-columns:1fr}.stats{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Yahya</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#prepare">Prepare</a></li>
+          <li><a href="#tips">Strategies</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#contact">Get Started</a>
+    </header>
+
+    <main>
+      <!-- New Hero Section -->
+      <div class="hero-intro">
+        <h1>Empowering Minds, Shaping Futures</h1>
+        <p>Join thousands of students achieving excellence and unlocking global opportunities.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="circle">15k+</div>
+          <p>Ambitious Students</p>
+        </div>
+        <div class="stat">
+          <div class="circle">98%</div>
+          <p>Proven Success</p>
+        </div>
+        <div class="stat">
+          <div class="circle">500+</div>
+          <p>Partner Universities</p>
+        </div>
+      </div>
+
+      <!-- ABOUT SECTION -->
+      <section id="about">
+        <h2>About Us</h2>
+        <div class="grid-3">
+          <div class="card"><div class="lead">Your Success Partner</div><p>We empower students to achieve their academic dreams through comprehensive guidance and proven strategies.</p></div>
+          <div class="card"><div class="lead">Clear Goals</div><p>Define academic objectives and create a roadmap with precision and confidence.</p></div>
+          <div class="card"><div class="lead">Expert Guidance</div><p>Access resources and advice tailored to your unique admission journey.</p></div>
+        </div>
+      </section>
+
+      <!-- PREPARE SECTION -->
+      <section id="prepare">
+        <h2>How to Prepare</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+          <div class="card"><h3>Understand Requirements</h3><p>Research and comprehend all university admission requirements thoroughly.</p><h3>Prepare Documents</h3><p>Gather transcripts, recommendation letters, and craft compelling personal statements.</p></div>
+          <div class="card"><h3>Practice Exams</h3><p>Prepare for entrance and language tests with dedication.</p><h3>Research Opportunities</h3><p>Explore scholarships, financial aid, and keep track of deadlines.</p></div>
+        </div>
+      </section>
+
+      <!-- TIPS SECTION -->
+      <section id="tips">
+        <h2>Tips & Strategies</h2>
+        <div class="grid-3">
+          <div class="card"><h4>Personal Statement</h4><ul><li>Be authentic and honest</li><li>Highlight unique strengths</li><li>Show passion for your field</li><li>Proofread multiple times</li></ul></div>
+          <div class="card"><h4>Time Management</h4><ul><li>Create a detailed schedule</li><li>Set realistic milestones</li><li>Balance prep with daily life</li></ul></div>
+          <div class="card"><h4>Interview Prep</h4><ul><li>Practice common questions</li><li>Research the university</li><li>Stay confident and calm</li></ul></div>
+        </div>
+      </section>
+
+      <!-- PROCESS SECTION -->
+      <section id="process">
+        <h2>Application Process</h2>
+        <div class="process">
+          <div class="step"><div class="num">01</div><div><strong>Research & Planning</strong><p style="color:var(--muted)">Identify target universities and requirements.</p></div></div>
+          <div class="step"><div class="num">02</div><div><strong>Document Preparation</strong><p style="color:var(--muted)">Gather documents and prepare application materials.</p></div></div>
+          <div class="step"><div class="num">03</div><div><strong>Application Submission</strong><p style="color:var(--muted)">Submit applications before deadlines.</p></div></div>
+          <div class="step"><div class="num">04</div><div><strong>Interview & Follow-up</strong><p style="color:var(--muted)">Prepare for interviews and maintain communication.</p></div></div>
+          <div class="step"><div class="num">05</div><div><strong>Decision & Enrollment</strong><p style="color:var(--muted)">Review offers and complete enrollment.</p></div></div>
+        </div>
+      </section>
+
+      <!-- SUCCESS STORIES -->
+      <section id="stories">
+        <h2>Success Stories</h2>
+        <div class="testimonial">
+          <blockquote>"The guidance I received was invaluable. The personalized approach helped me craft a compelling application that got me into my dream university!"</blockquote>
+          <p><strong>Sarah Ahmed</strong> — MIT • Computer Science</p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2>Ready to Begin?</h2>
+        <div style="display:grid;grid-template-columns:1fr 360px;gap:18px">
+          <div class="card">
+            <p>Take the first step towards your university admission success. Get personalized guidance today.</p>
+            <form onsubmit="submitForm(event)">
+              <input type="text" name="name" placeholder="Full Name" required>
+              <input type="email" name="email" placeholder="Email Address" required>
+              <textarea name="message" placeholder="Message"></textarea>
+              <button type="submit" class="button primary">Send Message</button>
+            </form>
+          </div>
+          <aside class="card">
+            <h4>Contact Info</h4>
+            <p><strong>Email:</strong> yahyapatel0105@gmail.com</p>
+            <p><strong>Phone:</strong> 08898555002</p>
+            <p><strong>Location:</strong> GB</p>
+            <h4>Why Choose Us?</h4>
+            <ul><li>15K+ Students Helped</li><li>98% Success Rate</li><li>500+ Universities</li><li>24/7 Support</li></ul>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div></div>
+      <div style="text-align:right">
+        <div style="font-weight:700">Yahya</div>
+        <div style="color:var(--muted);font-size:13px"></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function submitForm(e){
+      e.preventDefault();
+      alert('Message sent — this demo page does not have a backend.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
+
